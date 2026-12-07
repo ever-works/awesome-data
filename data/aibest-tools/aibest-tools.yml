@@ -1,0 +1,21 @@
+name: AIBest.Tools
+description: Curated list of trending AI tools with categories, collections and
+  an editor's choice selection.
+source_url: https://aibest.tools/
+category: AI & ML Awesome Hubs
+tags:
+  - ai-tools
+  - ai-directory
+  - curated
+featured: false
+markdown: |-
+  ## Overview
+
+  AIBest.Tools collects AI tools that are trending right now and groups them into categories and themed collections.
+
+  ## Features
+
+  - Category browsing and search
+  - Editor's choice and other collections
+  - Submission form for makers
+updated_at: 2026-12-07 16:49
