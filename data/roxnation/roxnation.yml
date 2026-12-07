@@ -1,0 +1,20 @@
+name: RoxNation
+description: French directory of gyms and clubs that offer Hyrox training,
+  searchable by city and region.
+source_url: https://roxnation.fr/
+category: Themed Directories
+tags:
+  - fitness
+  - french
+featured: false
+markdown: |-
+  ## Overview
+
+  RoxNation helps people in France find a place to train for Hyrox.
+
+  ## Features
+
+  - Gyms and clubs by region
+  - Search by city
+  - Hyrox guides
+updated_at: 2026-12-07 17:18
