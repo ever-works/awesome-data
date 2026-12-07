@@ -1,0 +1,20 @@
+name: Launches
+description: Weekly launch board where products can launch on any day and votes
+  run all week, so the best of the week rise to the top.
+source_url: https://launches.app/
+category: Launch & Product Directories
+tags:
+  - product-launch
+  - launches
+featured: false
+markdown: |-
+  ## Overview
+
+  Launches groups products by week and lets the community vote on them for the whole week.
+
+  ## Features
+
+  - Weekly voting
+  - Categories
+  - Launch any day of the week
+updated_at: 2026-12-07 17:15
