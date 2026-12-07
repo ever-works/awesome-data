@@ -1,0 +1,22 @@
+name: AIHeron
+description: Chinese-language AI navigation site (智鹭AI导航) with 15,000+ products
+  updated daily, covering writing, image, music, plugins, MCP servers and
+  prompts.
+source_url: https://www.aiheron.com/
+category: AI & ML Awesome Hubs
+tags:
+  - ai-tools
+  - ai-directory
+  - chinese
+featured: false
+markdown: |-
+  ## Overview
+
+  AIHeron is a Chinese AI tools directory that also lists MCP servers, GPTs, prompts and AI tutorials.
+
+  ## Features
+
+  - 15,000+ AI products, updated daily
+  - Sections for MCP servers, GPTs and prompts
+  - Tutorials and daily AI news
+updated_at: 2026-12-07 16:49

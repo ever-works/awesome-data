@@ -1,0 +1,21 @@
+name: Uno Directory
+description: Curated directory of about 2,700 AI, productivity and SaaS tools,
+  with categories, alternatives and listing submissions.
+source_url: https://uno.directory/
+category: AI & ML Awesome Hubs
+tags:
+  - ai-tools
+  - saas
+  - productivity
+featured: false
+markdown: |-
+  ## Overview
+
+  Uno Directory lists software tools by category and shows alternatives for each listing.
+
+  ## Features
+
+  - About 2,700 tools
+  - Categories and alternatives
+  - Free and premium listings
+updated_at: 2026-12-07 16:49

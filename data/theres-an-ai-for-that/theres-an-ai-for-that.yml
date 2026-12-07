@@ -1,0 +1,20 @@
+name: There's An AI For That
+description: AI tools database organized by the task each tool does, so you can
+  start from the job and find the tools for it.
+source_url: https://theresanaiforthat.com/
+category: AI & ML Awesome Hubs
+tags:
+  - ai-tools
+  - ai-directory
+featured: false
+markdown: |-
+  ## Overview
+
+  There's An AI For That indexes AI tools by task and keeps adding new ones.
+
+  ## Features
+
+  - Tools grouped by task
+  - Search across the database
+  - New tools added regularly
+updated_at: 2026-12-07 16:49

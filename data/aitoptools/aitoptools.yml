@@ -1,0 +1,21 @@
+name: AITopTools
+description: AI tools directory updated daily, with reviews, a top-100 list, a
+  goal-based finder and guides.
+source_url: https://aitoptools.com/
+category: AI & ML Awesome Hubs
+tags:
+  - ai-tools
+  - ai-directory
+  - reviews
+featured: false
+markdown: |-
+  ## Overview
+
+  AITopTools covers AI tools for business, creative work, development and everyday tasks, with practical details for each.
+
+  ## Features
+
+  - Top 100 and free AI tools lists
+  - Find tools by goal
+  - Guides and AI news
+updated_at: 2026-12-07 16:49

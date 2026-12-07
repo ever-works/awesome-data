@@ -1,0 +1,20 @@
+name: RankYourAI
+description: AI tools directory aimed at business use, with categories such as
+  AI writing, marketing and SEO.
+source_url: https://rankyourai.com/
+category: AI & ML Awesome Hubs
+tags:
+  - ai-tools
+  - ai-directory
+featured: false
+markdown: |-
+  ## Overview
+
+  RankYourAI lists AI tools that help businesses grow and lets makers submit their own.
+
+  ## Features
+
+  - Business-focused categories
+  - Popular categories on the home page
+  - Tool submissions
+updated_at: 2026-12-07 16:49

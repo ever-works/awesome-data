@@ -1,0 +1,22 @@
+name: AI Launch Space
+description: Directory of AI tools, agents and apps from indie makers, with
+  comparison pages such as API prices per million tokens and coding agents side
+  by side.
+source_url: https://www.ailaunch.space/
+category: AI & ML Awesome Hubs
+tags:
+  - ai-tools
+  - product-launch
+  - ai-agents
+featured: false
+markdown: |-
+  ## Overview
+
+  AI Launch Space lists AI products built by indie hackers and founders, and adds comparison pages that help choose between them.
+
+  ## Features
+
+  - AI tools, agents and apps from independent builders
+  - Comparison pages for model API prices and coding agents
+  - Product submissions for makers
+updated_at: 2026-12-07 16:49

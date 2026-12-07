@@ -1,0 +1,20 @@
+name: Supertools
+description: Categorized collection of useful AI tools from The Rundown AI newsletter.
+source_url: https://www.therundown.ai/tools
+category: AI & ML Awesome Hubs
+tags:
+  - ai-tools
+  - ai-directory
+  - curated
+featured: false
+markdown: |-
+  ## Overview
+
+  Supertools is the AI tools directory of The Rundown AI. It now lives on the newsletter's own site.
+
+  ## Features
+
+  - AI tools organized by category
+  - Picks from a daily AI newsletter
+  - Free to browse
+updated_at: 2026-12-07 16:49

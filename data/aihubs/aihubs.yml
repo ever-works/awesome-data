@@ -1,0 +1,20 @@
+name: AiHubs
+description: AI tools directory updated daily, with categories for images,
+  video, voice, marketing, text and more.
+source_url: https://aihubs.ai/
+category: AI & ML Awesome Hubs
+tags:
+  - ai-tools
+  - ai-directory
+featured: false
+markdown: |-
+  ## Overview
+
+  AiHubs adds new AI applications every day and sorts them into categories and collections.
+
+  ## Features
+
+  - Daily additions
+  - Categories and collections
+  - Search across all tools
+updated_at: 2026-12-07 16:49

@@ -1,0 +1,20 @@
+name: Woy AI
+description: AI tools directory grouped into categories such as business,
+  education, entertainment, detectors and video editing.
+source_url: https://woy.ai/
+category: AI & ML Awesome Hubs
+tags:
+  - ai-tools
+  - ai-directory
+featured: false
+markdown: |-
+  ## Overview
+
+  Woy AI lists the latest AI tools by category and accepts submissions from makers.
+
+  ## Features
+
+  - Categories with tool counts
+  - Dated listings
+  - Tool submissions
+updated_at: 2026-12-07 16:49

@@ -1,0 +1,20 @@
+name: LinkDirs
+description: AI tools and resources directory with categories, tags, collections
+  and a newsletter.
+source_url: https://lddir.com/
+category: AI & ML Awesome Hubs
+tags:
+  - ai-tools
+  - ai-directory
+featured: false
+markdown: |-
+  ## Overview
+
+  LinkDirs lists popular AI tools and resources for starting a project.
+
+  ## Features
+
+  - Categories, tags and collections
+  - Latest products feed
+  - Newsletter
+updated_at: 2026-12-07 16:49

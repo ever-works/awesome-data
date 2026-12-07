@@ -1,0 +1,21 @@
+name: ToolBloom
+description: AI tools directory for finding and comparing free and paid tools
+  for writing, images, video, coding, e-commerce and more.
+source_url: https://toolbloom.ai/
+category: AI & ML Awesome Hubs
+tags:
+  - ai-tools
+  - ai-directory
+  - comparison
+featured: false
+markdown: |-
+  ## Overview
+
+  ToolBloom lets visitors browse AI tools by category and compare them.
+
+  ## Features
+
+  - Categories from e-commerce to file management
+  - Featured tools
+  - Tool submissions
+updated_at: 2026-12-07 16:49

@@ -1,0 +1,20 @@
+name: AIToolFame
+description: Curated list of 500+ AI tools in 30 categories, from image and
+  video to writing, code and chatbots, with a feed of the newest additions.
+source_url: https://aitoolfame.com/
+category: AI & ML Awesome Hubs
+tags:
+  - ai-tools
+  - ai-directory
+featured: false
+markdown: |-
+  ## Overview
+
+  AIToolFame keeps a hand-picked set of AI tools and lets visitors browse them by category or search by task.
+
+  ## Features
+
+  - 500+ AI tools in 30 categories
+  - Newest additions feed
+  - Search by task
+updated_at: 2026-12-07 16:49

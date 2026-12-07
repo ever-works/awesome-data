@@ -1,0 +1,21 @@
+name: AITrustList
+description: AI tools directory ranked by monthly traffic, growth and
+  engagement, with country and acquisition-channel breakdowns.
+source_url: https://aitrustlist.com/
+category: AI & ML Awesome Hubs
+tags:
+  - ai-tools
+  - ai-directory
+  - comparison
+featured: false
+markdown: |-
+  ## Overview
+
+  AITrustList ranks AI products with traffic data so visitors can see which tools are gaining users.
+
+  ## Features
+
+  - Live leaderboard of AI tools
+  - Growth radar
+  - Tools grouped by task
+updated_at: 2026-12-07 16:49
