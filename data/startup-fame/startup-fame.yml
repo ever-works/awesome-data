@@ -1,0 +1,20 @@
+name: Startup Fame
+description: Reviewed startup directory browsable by category, location and
+  founder, with guides for makers.
+source_url: https://startupfa.me/
+category: Launch & Product Directories
+tags:
+  - startups
+  - product-discovery
+featured: false
+markdown: |-
+  ## Overview
+
+  Startup Fame reviews each listing before it goes live and organizes startups by category and country.
+
+  ## Features
+
+  - Reviewed listings
+  - Browse by category, location or founder
+  - Guides for founders
+updated_at: 2026-12-07 17:15
