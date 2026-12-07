@@ -1,0 +1,21 @@
+name: Open Launch
+description: Daily launch platform for tech products with upvotes, launch badges
+  and premium spots.
+source_url: https://openlaunch.ai/
+category: Launch & Product Directories
+tags:
+  - product-launch
+  - launches
+  - startups
+featured: false
+markdown: |-
+  ## Overview
+
+  Open Launch lets makers submit a product, collect upvotes and display a launch badge.
+
+  ## Features
+
+  - Daily launches and upvotes
+  - Launch badges
+  - Free and premium submissions
+updated_at: 2026-12-07 17:15
