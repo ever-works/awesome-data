@@ -1,0 +1,20 @@
+name: SaaS AI Tools
+description: Directory of generative AI tools with search, a community section
+  and tool submissions.
+source_url: https://saasaitools.com/
+category: AI & ML Awesome Hubs
+tags:
+  - ai-tools
+  - ai-directory
+featured: false
+markdown: |-
+  ## Overview
+
+  SaaS AI Tools collects AI-powered products for creative and business work.
+
+  ## Features
+
+  - Generative AI tools
+  - Search
+  - Community and submissions
+updated_at: 2026-12-07 16:49
