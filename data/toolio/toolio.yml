@@ -1,8 +1,7 @@
 name: Toolio
-description: Toolio is a directory platform that lists business and productivity
-  tools, making it a relevant addition to the awesome directories meta
-  collection.
-source_url: https://toolio.pro
+description: Directory of AI and business software where each tool is opened,
+  scored and dated by a named reviewer.
+source_url: https://www.toolio.ai/
 category: Themed Directories
 tags:
   - business-tools
@@ -13,7 +12,7 @@ markdown: >
   # Toolio
 
 
-  **Website:** [https://toolio.pro](https://toolio.pro)
+  **Website:** [https://www.toolio.ai/](https://www.toolio.ai/)
 
 
   **Category:** Themed Directories
@@ -41,4 +40,4 @@ markdown: >
   ## Pricing
 
   No pricing information provided.
-updated_at: 2026-04-23 14:34
+updated_at: 2026-12-07 17:21
