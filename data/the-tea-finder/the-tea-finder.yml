@@ -1,0 +1,20 @@
+name: The Tea Finder
+description: Directory of tea houses, bubble tea shops and tea makers in the
+  United States, with ratings.
+source_url: https://theteafinder.com/
+category: Themed Directories
+tags:
+  - food
+  - directory
+featured: false
+markdown: |-
+  ## Overview
+
+  The Tea Finder helps find a tea house or bubble tea shop nearby.
+
+  ## Features
+
+  - Tea houses, bubble tea shops and tea makers
+  - Ratings
+  - Search by location
+updated_at: 2026-12-07 17:18

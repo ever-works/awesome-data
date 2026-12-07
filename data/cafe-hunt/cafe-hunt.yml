@@ -1,0 +1,21 @@
+name: Cafe Hunt
+description: Directory of laptop-friendly cafes with verified Wi-Fi and power
+  outlets, for remote workers, digital nomads and students.
+source_url: https://www.gocafehunt.com/
+category: Remote Work
+tags:
+  - remote-work
+  - digital-nomad
+  - coworking
+featured: false
+markdown: |-
+  ## Overview
+
+  Cafe Hunt helps find a cafe to work from, with details that matter for a workday.
+
+  ## Features
+
+  - Verified Wi-Fi and power outlets
+  - Search by location
+  - Cafe submissions
+updated_at: 2026-12-07 17:18

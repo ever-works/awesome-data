@@ -1,0 +1,22 @@
+name: MacAppHQ
+description: Chinese-language Mac app recommendations and reviews, grouped by
+  use case, with comparisons and workflow guides.
+source_url: https://www.macapphq.com/en
+category: Themed Directories
+tags:
+  - macos
+  - apps
+  - reviews
+  - chinese
+featured: false
+markdown: |-
+  ## Overview
+
+  MacAppHQ tests Mac apps and explains which situations each one fits.
+
+  ## Features
+
+  - Mac app reviews
+  - Picks by use case
+  - Indie app listings
+updated_at: 2026-12-07 17:18

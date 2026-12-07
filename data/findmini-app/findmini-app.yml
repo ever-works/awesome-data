@@ -1,0 +1,21 @@
+name: FindMini.app
+description: Catalog of 11,900+ Telegram and TON mini apps in categories such as
+  games, productivity and dating, with rankings.
+source_url: https://www.findmini.app/
+category: Themed Directories
+tags:
+  - telegram
+  - apps
+  - bots
+featured: false
+markdown: |-
+  ## Overview
+
+  FindMini.app tracks mini apps that run inside Telegram and shows which categories are growing.
+
+  ## Features
+
+  - 11,900+ mini apps
+  - Categories and rankings
+  - Category trend tracker
+updated_at: 2026-12-07 17:18

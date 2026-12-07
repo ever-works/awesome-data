@@ -1,0 +1,20 @@
+name: Bookselects
+description: Book recommendations collected from authors, entrepreneurs,
+  investors and other public figures, browsable by person and genre.
+source_url: https://www.bookselects.com/
+category: Learning Education
+tags:
+  - books
+  - learning
+featured: false
+markdown: |-
+  ## Overview
+
+  Bookselects gathers thousands of book recommendations and shows who recommended each book.
+
+  ## Features
+
+  - Recommendations grouped by person
+  - Fiction and non-fiction lists
+  - Trending books
+updated_at: 2026-12-07 17:18

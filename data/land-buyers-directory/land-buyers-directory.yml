@@ -1,0 +1,20 @@
+name: Land Buyers Directory
+description: Directory of companies that buy vacant land in each US state, with
+  one form to reach several buyers.
+source_url: https://webuylandfast.com/
+category: Themed Directories
+tags:
+  - real-estate
+  - directory
+featured: false
+markdown: |-
+  ## Overview
+
+  Land Buyers Directory helps landowners compare companies that buy land.
+
+  ## Features
+
+  - Buyers in all 50 states
+  - One form for several buyers
+  - Dated updates
+updated_at: 2026-12-07 17:18

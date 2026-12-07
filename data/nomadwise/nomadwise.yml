@@ -1,0 +1,21 @@
+name: Nomadwise
+description: Cafes and coworking spaces for digital nomads worldwide, with Wi-Fi
+  speeds, ratings and filters for quiet areas and meeting rooms.
+source_url: https://www.nomadwise.io/
+category: Remote Work
+tags:
+  - digital-nomad
+  - remote-work
+  - coworking
+featured: false
+markdown: |-
+  ## Overview
+
+  Nomadwise lists places to work from around the world and adds guides on tools for nomads.
+
+  ## Features
+
+  - Cafes and coworking spaces
+  - Wi-Fi speeds and ratings
+  - Guides on eSIMs, VPNs and insurance
+updated_at: 2026-12-07 17:18

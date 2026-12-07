@@ -2976,3 +2976,15 @@
   name: Deals
 - id: french
   name: French
+- id: sales
+  name: Sales
+- id: coworking
+  name: Coworking
+- id: astrology
+  name: Astrology
+- id: real-estate
+  name: Real Estate
+- id: food
+  name: Food
+- id: mental-health
+  name: Mental Health
