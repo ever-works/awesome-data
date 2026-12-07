@@ -1,0 +1,21 @@
+name: ufind.best
+description: Directory of software, AI tools and new launches, with weekly
+  voting competitions, alternatives pages and small free utilities.
+source_url: https://ufind.best/
+category: Launch & Product Directories
+tags:
+  - product-launch
+  - product-discovery
+  - alternatives
+featured: false
+markdown: |-
+  ## Overview
+
+  ufind.best combines a tool directory with weekly launch competitions judged by votes and a jury.
+
+  ## Features
+
+  - Weekly winners
+  - Alternatives to popular tools
+  - Free utilities without an account
+updated_at: 2026-12-07 17:15
