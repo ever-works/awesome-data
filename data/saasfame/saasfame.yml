@@ -1,0 +1,20 @@
+name: SaaSFame
+description: Curated SaaS directory with products in 37 categories, from CRM and
+  marketing to analytics and developer tools.
+source_url: https://saasfame.com/
+category: Launch & Product Directories
+tags:
+  - saas
+  - product-discovery
+featured: false
+markdown: |-
+  ## Overview
+
+  SaaSFame lists SaaS products by category and lets visitors search by task.
+
+  ## Features
+
+  - 37 categories
+  - Search by task
+  - Product submissions
+updated_at: 2026-12-07 17:15
