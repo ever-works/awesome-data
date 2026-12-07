@@ -1,0 +1,20 @@
+name: AI Tool Trek
+description: AI tools directory with more than 3,500 sites and tools, each with
+  an overview and traffic statistics.
+source_url: https://aitooltrek.com/
+category: AI & ML Awesome Hubs
+tags:
+  - ai-tools
+  - ai-directory
+featured: false
+markdown: |-
+  ## Overview
+
+  AI Tool Trek is a showcase of AI websites and tools, sorted into categories.
+
+  ## Features
+
+  - 3,500+ AI websites and tools
+  - Overview and traffic statistics per tool
+  - Tool submissions
+updated_at: 2026-12-07 16:49
