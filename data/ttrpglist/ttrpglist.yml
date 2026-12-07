@@ -1,0 +1,21 @@
+name: TTRPGList
+description: Directory of tabletop role-playing games with player counts,
+  ratings, systems and publishers, where publishers can submit games.
+source_url: https://ttrpglist.com/
+category: Themed Directories
+tags:
+  - tabletop
+  - rpg
+  - games
+featured: false
+markdown: |-
+  ## Overview
+
+  TTRPGList helps players find their next tabletop role-playing game.
+
+  ## Features
+
+  - Games with player counts and ratings
+  - Browse by system
+  - Game submissions
+updated_at: 2026-12-07 17:18
