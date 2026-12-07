@@ -1,0 +1,20 @@
+name: TestDevTools
+description: Hand-picked collection of software testing tools and resources,
+  with a related QA job board.
+source_url: https://testdev.tools/
+category: Development Tools
+tags:
+  - testing
+  - developer-tools
+featured: false
+markdown: |-
+  ## Overview
+
+  TestDevTools gathers tools that help testers and developers test software.
+
+  ## Features
+
+  - Testing tools and resources
+  - QA job board
+  - Blog
+updated_at: 2026-12-07 17:17
