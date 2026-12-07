@@ -1,0 +1,20 @@
+name: AIHuntList
+description: Directory of 5,000+ AI products in 200+ categories, alongside
+  tutorials and AI news.
+source_url: https://aihuntlist.com/
+category: AI & ML Awesome Hubs
+tags:
+  - ai-tools
+  - ai-directory
+featured: false
+markdown: |-
+  ## Overview
+
+  AIHuntList lists AI tools and apps by category and publishes guides and news next to the directory.
+
+  ## Features
+
+  - 5,000+ AI products
+  - 200+ categories
+  - Tutorials and news
+updated_at: 2026-12-07 16:49
