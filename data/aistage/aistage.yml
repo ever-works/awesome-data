@@ -1,0 +1,20 @@
+name: AIStage
+description: AI tools directory with 4,000+ tools in 230+ categories, featured
+  picks and pricing filters.
+source_url: https://aistage.net/
+category: AI & ML Awesome Hubs
+tags:
+  - ai-tools
+  - ai-directory
+featured: false
+markdown: |-
+  ## Overview
+
+  AIStage gathers AI websites and tools in one searchable catalog with a large set of categories.
+
+  ## Features
+
+  - 4,000+ AI tools
+  - 230+ categories
+  - Pricing filters and featured picks
+updated_at: 2026-12-07 16:49
