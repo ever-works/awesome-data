@@ -1,0 +1,20 @@
+name: Theralist
+description: Free directory of therapists in Canada, in English and French, to
+  find psychologists and counsellors nearby.
+source_url: https://theralist.ca/
+category: Themed Directories
+tags:
+  - mental-health
+  - health
+featured: false
+markdown: |-
+  ## Overview
+
+  Theralist lists mental health professionals across Canada and is free to search.
+
+  ## Features
+
+  - Therapists across Canada
+  - English and French
+  - Free to search
+updated_at: 2026-12-07 17:18
