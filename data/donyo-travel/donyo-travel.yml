@@ -1,0 +1,20 @@
+name: Donyo Travel
+description: Curated China destinations for international travelers, browsable
+  by region and tag, with travel guides in several languages.
+source_url: https://donyotravel.com/en
+category: Themed Directories
+tags:
+  - travel
+  - curated
+featured: false
+markdown: |-
+  ## Overview
+
+  Donyo Travel lists places to visit in China with local tips for visitors from abroad.
+
+  ## Features
+
+  - Destinations by region and tag
+  - Travel guides
+  - Several languages
+updated_at: 2026-12-07 17:18
