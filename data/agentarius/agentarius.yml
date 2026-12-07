@@ -1,0 +1,21 @@
+name: Agentarius
+description: Plain-English guide to about 150 AI tools, organized by job and by
+  task, with costs, known limits and head-to-head verdicts.
+source_url: https://agentarius.ai/
+category: AI & ML Awesome Hubs
+tags:
+  - ai-tools
+  - ai-directory
+  - comparison
+featured: false
+markdown: |-
+  ## Overview
+
+  Agentarius helps people pick an AI tool for the work they do every day. Each comparison ends with a verdict that names one tool.
+
+  ## Features
+
+  - Browse by job, by task or the full tool list
+  - Side-by-side comparisons and suggested tool stacks
+  - Beginner guide, quiz and glossary
+updated_at: 2026-12-07 16:49
