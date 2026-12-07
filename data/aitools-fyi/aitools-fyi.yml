@@ -1,0 +1,21 @@
+name: aitools.fyi
+description: Curated AI tools directory with free, freemium and paid filters,
+  plus deals and a newsletter.
+source_url: https://aitools.fyi/
+category: AI & ML Awesome Hubs
+tags:
+  - ai-tools
+  - ai-directory
+  - free-tools
+featured: false
+markdown: |-
+  ## Overview
+
+  aitools.fyi collects AI tools for building projects faster and tags each one by pricing model.
+
+  ## Features
+
+  - Free, freemium and paid filters
+  - Deals on AI tools
+  - Newsletter
+updated_at: 2026-12-07 16:49
