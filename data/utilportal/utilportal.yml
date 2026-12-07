@@ -1,0 +1,21 @@
+name: UtilPortal
+description: Tool directory with rankings and collections across finance,
+  support, e-commerce and analytics, plus boilerplates for many frameworks.
+source_url: https://utilportal.com/
+category: Launch & Product Directories
+tags:
+  - tools
+  - boilerplate
+  - product-discovery
+featured: false
+markdown: |-
+  ## Overview
+
+  UtilPortal lists tools and resources by category, tag and ranking.
+
+  ## Features
+
+  - Rankings and collections
+  - Categories from finance to education
+  - Boilerplates by framework
+updated_at: 2026-12-07 17:15
