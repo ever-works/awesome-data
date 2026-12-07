@@ -1,0 +1,20 @@
+name: AI With Me
+description: AI tools directory organized by category and use case, covering
+  writing, coding, design and marketing, with a ranking page.
+source_url: https://aiwith.me/
+category: AI & ML Awesome Hubs
+tags:
+  - ai-tools
+  - ai-directory
+featured: false
+markdown: |-
+  ## Overview
+
+  AI With Me helps people find the right AI tool for a task by category or by use case.
+
+  ## Features
+
+  - Category and use-case browsing
+  - Tool ranking
+  - Submissions from makers
+updated_at: 2026-12-07 16:49
