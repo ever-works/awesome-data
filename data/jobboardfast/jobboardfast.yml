@@ -1,0 +1,21 @@
+name: JobBoardFast
+description: Directory of niche job boards by industry and location, plus a
+  comparison of tools to build and run a job board.
+source_url: https://jobboardfast.com/
+category: Meta Awesome Directories
+tags:
+  - job-boards
+  - directory-of-directories
+  - tools
+featured: false
+markdown: |-
+  ## Overview
+
+  JobBoardFast covers the job board industry: the boards themselves and the software behind them.
+
+  ## Features
+
+  - Job boards by industry and location
+  - Job board software compared
+  - Guides for running a niche board
+updated_at: 2026-12-07 17:17
