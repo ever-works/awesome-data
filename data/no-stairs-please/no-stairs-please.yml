@@ -1,0 +1,21 @@
+name: No Stairs Please
+description: Directory of small live music venues across the US and British
+  Columbia, with booking contacts, room layouts, photos and weekday show heat
+  maps.
+source_url: https://nostairsplease.com/
+category: Music Directories
+tags:
+  - music
+  - directory
+featured: false
+markdown: |-
+  ## Overview
+
+  No Stairs Please helps bands find small stages and the person who books each one.
+
+  ## Features
+
+  - Booking contacts and lead times for each venue
+  - Capacity, room layout and photos
+  - Map view and weekday heat maps of live music
+updated_at: 2026-12-07 17:05
