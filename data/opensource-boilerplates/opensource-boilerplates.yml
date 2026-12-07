@@ -1,0 +1,22 @@
+name: Open Source Boilerplates
+description: Handpicked list of open source boilerplates and starter kits,
+  filterable by technology from React and Next.js to Django, Flutter and React
+  Native.
+source_url: https://opensourceboilerplates.com/
+category: Development Tools
+tags:
+  - boilerplate
+  - open-source
+  - developer-tools
+featured: false
+markdown: |-
+  ## Overview
+
+  Open Source Boilerplates collects free starter kits for web, mobile and desktop projects.
+
+  ## Features
+
+  - Filters by technology
+  - Repo submissions
+  - Web, mobile and extension starters
+updated_at: 2026-12-07 17:17
