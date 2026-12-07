@@ -1,0 +1,20 @@
+name: RevManic
+description: Atlas of revenue and sales tools mapped to the stages of the
+  revenue cycle, searchable by job, category or product.
+source_url: https://revmanic.com/
+category: Business Entrepreneurship
+tags:
+  - sales
+  - business-tools
+featured: false
+markdown: |-
+  ## Overview
+
+  RevManic places each sales tool on a map of the revenue cycle and explains why it belongs there.
+
+  ## Features
+
+  - Map of the revenue cycle
+  - Search by job, category or product
+  - Comparisons
+updated_at: 2026-12-07 17:18
