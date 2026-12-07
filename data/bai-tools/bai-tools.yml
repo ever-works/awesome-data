@@ -1,0 +1,20 @@
+name: BAI.tools
+description: AI tools directory available in 16 languages, with category
+  browsing and tool submissions.
+source_url: https://bai.tools/
+category: AI & ML Awesome Hubs
+tags:
+  - ai-tools
+  - ai-directory
+featured: false
+markdown: |-
+  ## Overview
+
+  BAI.tools lists new AI tools by category and translates the directory into 16 languages.
+
+  ## Features
+
+  - 16 interface languages
+  - Category browsing
+  - Tool submissions
+updated_at: 2026-12-07 16:49
