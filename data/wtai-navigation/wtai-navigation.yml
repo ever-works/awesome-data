@@ -1,0 +1,20 @@
+name: WTAI Navigation
+description: AI navigation site listing thousands of AI products by category and
+  tag, with a newsletter.
+source_url: https://wtai.cc/
+category: AI & ML Awesome Hubs
+tags:
+  - ai-tools
+  - ai-directory
+featured: false
+markdown: |-
+  ## Overview
+
+  WTAI Navigation keeps a large, current list of AI products for quick navigation.
+
+  ## Features
+
+  - Thousands of AI products
+  - Categories and tags
+  - Newsletter
+updated_at: 2026-12-07 16:49
