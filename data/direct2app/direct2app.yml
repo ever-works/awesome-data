@@ -1,0 +1,21 @@
+name: Direct2App
+description: Software discovery site with recent product launches, collections
+  and tag filters.
+source_url: https://www.direct2app.com/
+category: Launch & Product Directories
+tags:
+  - product-discovery
+  - product-launch
+  - saas
+featured: false
+markdown: |-
+  ## Overview
+
+  Direct2App is a starting point for finding software: search for a need, narrow it with tags and check recent listings.
+
+  ## Features
+
+  - Search and tag filters
+  - Recent launches
+  - Collections
+updated_at: 2026-12-07 17:15
