@@ -1,0 +1,21 @@
+name: OpenAlternative
+description: Curated collection of open source alternatives to popular SaaS
+  products, with self-hosted, AI-native and trending filters.
+source_url: https://openalternative.co/
+category: Open Source
+tags:
+  - open-source
+  - alternatives
+  - self-hosted
+featured: false
+markdown: |-
+  ## Overview
+
+  OpenAlternative helps replace paid software with open source tools, grouped by the product they replace.
+
+  ## Features
+
+  - Alternatives grouped by the product they replace
+  - Self-hosted and AI-native filters
+  - Categories, collections and licenses
+updated_at: 2026-12-07 17:15

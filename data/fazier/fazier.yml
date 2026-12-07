@@ -1,0 +1,21 @@
+name: Fazier
+description: Daily launch platform for tech startups with a leaderboard, reviews
+  and free product submissions.
+source_url: https://fazier.com/
+category: Launch & Product Directories
+tags:
+  - product-launch
+  - startups
+  - launches
+featured: false
+markdown: |-
+  ## Overview
+
+  Fazier shows new products every day and lets makers submit theirs for free.
+
+  ## Features
+
+  - Daily launches
+  - Leaderboard and reviews
+  - Launch guide for makers
+updated_at: 2026-12-07 17:15

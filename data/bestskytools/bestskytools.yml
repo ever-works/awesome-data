@@ -1,0 +1,21 @@
+name: BestskyTools
+description: Discovery and launch site for AI and SaaS tools, with feature
+  comparisons and alternatives.
+source_url: https://bestsky.tools/
+category: Launch & Product Directories
+tags:
+  - product-launch
+  - ai-tools
+  - saas
+featured: false
+markdown: |-
+  ## Overview
+
+  BestskyTools lists new AI and SaaS tools and lets makers launch their own.
+
+  ## Features
+
+  - AI and SaaS tool listings
+  - Comparisons and alternatives
+  - Tool submissions
+updated_at: 2026-12-07 17:15

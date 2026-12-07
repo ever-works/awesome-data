@@ -1,0 +1,21 @@
+name: Xinquji
+description: Chinese product discovery community (新趣集) for new websites, mobile
+  apps and tech products, with daily, weekly and yearly rankings.
+source_url: https://xinquji.com/
+category: Launch & Product Directories
+tags:
+  - product-discovery
+  - chinese
+  - launches
+featured: false
+markdown: |-
+  ## Overview
+
+  Xinquji lets its community post and vote on new products and publishes articles about them.
+
+  ## Features
+
+  - Daily, weekly, monthly and yearly rankings
+  - Product categories
+  - Community articles
+updated_at: 2026-12-07 17:15

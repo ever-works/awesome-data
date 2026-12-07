@@ -1,0 +1,21 @@
+name: Projecthunt
+description: "SaaS directory with one dense page per product: what it does, who
+  made it, what it costs and what it connects to."
+source_url: https://projecthunt.me/
+category: Launch & Product Directories
+tags:
+  - saas
+  - product-discovery
+  - comparison
+featured: false
+markdown: |-
+  ## Overview
+
+  Projecthunt introduces SaaS products with editor picks, collections, integrations and comparisons.
+
+  ## Features
+
+  - One page per product with pricing and integrations
+  - Editor picks and collections
+  - Product comparisons
+updated_at: 2026-12-07 17:15

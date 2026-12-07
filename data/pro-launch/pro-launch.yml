@@ -1,0 +1,21 @@
+name: Pro Launch
+description: Weekly launch platform for startups and SaaS, with a homepage
+  spotlight and a permanent project page for each launch.
+source_url: https://prolaunch.net/
+category: Launch & Product Directories
+tags:
+  - product-launch
+  - startups
+  - saas
+featured: false
+markdown: |-
+  ## Overview
+
+  Pro Launch has one launch day a week, so each startup gets attention instead of being buried.
+
+  ## Features
+
+  - Weekly launches with upvotes
+  - Permanent project pages
+  - Homepage spotlight
+updated_at: 2026-12-07 17:15

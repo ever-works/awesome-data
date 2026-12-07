@@ -1,0 +1,21 @@
+name: ToolFame
+description: Directory of 1,000+ online tools in 33 categories, covering AI,
+  design, marketing, writing and productivity.
+source_url: https://toolfame.com/
+category: Launch & Product Directories
+tags:
+  - tools
+  - free-tools
+  - product-discovery
+featured: false
+markdown: |-
+  ## Overview
+
+  ToolFame helps find an online tool by task or by category.
+
+  ## Features
+
+  - 1,000+ tools in 33 categories
+  - Search by task
+  - Tool submissions
+updated_at: 2026-12-07 17:15

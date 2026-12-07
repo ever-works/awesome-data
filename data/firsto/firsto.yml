@@ -1,0 +1,22 @@
+name: Firsto
+description: Launch platform where every product gets a permanent, searchable
+  page on launch day, with daily rankings by upvotes and a list of other launch
+  sites.
+source_url: https://firsto.co/
+category: Launch & Product Directories
+tags:
+  - product-launch
+  - startups
+  - launches
+featured: false
+markdown: |-
+  ## Overview
+
+  Firsto lists each launch on its home page the day it goes live, without an upvote race to get seen.
+
+  ## Features
+
+  - Permanent product pages
+  - Daily rankings that reset every day
+  - List of launch sites and free tools
+updated_at: 2026-12-07 17:15

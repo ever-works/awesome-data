@@ -1,0 +1,21 @@
+name: IndieVoice
+description: Directory of indie products where every listing comes with an
+  interview of its founder.
+source_url: https://indievoice.app/
+category: Launch & Product Directories
+tags:
+  - startups
+  - product-discovery
+  - bootstrapping
+featured: false
+markdown: |-
+  ## Overview
+
+  IndieVoice lets indie founders tell the story behind their product. Verified listings are free.
+
+  ## Features
+
+  - Founder interview on every listing
+  - Free verified listings
+  - Paid highlight spots
+updated_at: 2026-12-07 17:15

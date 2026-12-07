@@ -1,0 +1,21 @@
+name: SaaSCity
+description: SaaS and AI tool directory that shows weekly launches on a live
+  city map, with seven days of community voting per launch.
+source_url: https://saascity.io/
+category: Launch & Product Directories
+tags:
+  - saas
+  - product-launch
+  - launches
+featured: false
+markdown: |-
+  ## Overview
+
+  SaaSCity turns its product directory into a city map and keeps a permanent page for every launched product.
+
+  ## Features
+
+  - Weekly launches with community voting
+  - Live city map of products
+  - List of other directories
+updated_at: 2026-12-07 17:15

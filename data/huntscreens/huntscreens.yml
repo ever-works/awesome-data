@@ -1,0 +1,21 @@
+name: HuntScreens
+description: Daily feed of new AI tools and startup launches, with categories, a
+  random pick and Telegram updates.
+source_url: https://huntscreens.com/
+category: Launch & Product Directories
+tags:
+  - product-discovery
+  - ai-tools
+  - startups
+featured: false
+markdown: |-
+  ## Overview
+
+  HuntScreens tracks fresh AI products and startup launches and updates every day.
+
+  ## Features
+
+  - Daily updates
+  - Categories and agent tools section
+  - Telegram channel
+updated_at: 2026-12-07 17:15

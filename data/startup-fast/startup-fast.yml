@@ -1,0 +1,20 @@
+name: Startup Fast
+description: Startup directory with community rankings, reviews and columns,
+  where makers submit their products.
+source_url: https://www.startupfa.st/
+category: Launch & Product Directories
+tags:
+  - startups
+  - product-launch
+featured: false
+markdown: |-
+  ## Overview
+
+  Startup Fast lists startups submitted by their makers and ranks them with community votes.
+
+  ## Features
+
+  - Community rankings
+  - Reviews and columns
+  - Product submissions
+updated_at: 2026-12-07 17:15
