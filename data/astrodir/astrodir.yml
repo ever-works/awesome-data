@@ -1,0 +1,21 @@
+name: AstroDir
+description: Directory of astrology apps, tarot sites, Bazi calculators, I Ching
+  and Feng Shui tools, with comparison notes.
+source_url: https://astrodir.com/
+category: Themed Directories
+tags:
+  - astrology
+  - ai-tools
+  - directory
+featured: false
+markdown: |-
+  ## Overview
+
+  AstroDir covers traditional and AI tools for astrology and related practices, from both East and West.
+
+  ## Features
+
+  - Astrology, tarot and Bazi tools
+  - Traditional and AI tools
+  - Rankings and notes
+updated_at: 2026-12-07 17:18
