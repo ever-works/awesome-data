@@ -1,0 +1,21 @@
+name: MHS Hub
+description: "Directory of projects that let AI agents discover and operate
+  physical hardware: robot drivers, open hardware and MCP servers for devices."
+source_url: https://model-hardware-standard.com/
+category: Robotics
+tags:
+  - robotics
+  - hardware
+  - ai-agents
+featured: false
+markdown: |-
+  ## Overview
+
+  MHS Hub collects projects around the Model Hardware Standard, a proposal for a shared way for AI agents to work with physical equipment.
+
+  ## Features
+
+  - Hardware and robotics projects
+  - MCP servers for devices
+  - English and Simplified Chinese
+updated_at: 2026-12-07 16:49
