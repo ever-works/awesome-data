@@ -1,0 +1,19 @@
+name: Grambots
+description: Hand-picked Telegram bots browsable by category, with a newsletter of new bots.
+source_url: https://www.grambots.com/
+category: Themed Directories
+tags:
+  - telegram
+  - bots
+featured: false
+markdown: |-
+  ## Overview
+
+  Grambots only lists Telegram bots that work and are worth using.
+
+  ## Features
+
+  - Bots by category
+  - Newsletter of new bots
+  - Bot submissions
+updated_at: 2026-12-07 17:18
