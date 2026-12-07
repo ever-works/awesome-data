@@ -1,0 +1,21 @@
+name: Shadcn Templates
+description: "Collection of shadcn/ui resources: 600+ templates, component
+  libraries, blocks, boilerplates, admin dashboards and theme generators."
+source_url: https://shadcntemplates.com/
+category: Web Development
+tags:
+  - shadcn
+  - templates
+  - ui-components
+featured: false
+markdown: |-
+  ## Overview
+
+  Shadcn Templates gathers templates and building blocks made with shadcn/ui.
+
+  ## Features
+
+  - Templates, blocks and component libraries
+  - Boilerplates and admin dashboards
+  - Theme generators, icons and charts
+updated_at: 2026-12-07 17:17

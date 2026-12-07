@@ -1,0 +1,21 @@
+name: Best SaaS Boilerplates
+description: Directory of 119 SaaS boilerplates filterable by framework,
+  features and integrations.
+source_url: https://saasboilerplates.dev/
+category: Development Tools
+tags:
+  - boilerplate
+  - saas
+  - developer-tools
+featured: false
+markdown: |-
+  ## Overview
+
+  Best SaaS Boilerplates compares starter kits for SaaS products across many frameworks.
+
+  ## Features
+
+  - 119 boilerplates
+  - Filters by framework, features and integrations
+  - Free and paid starters
+updated_at: 2026-12-07 17:17

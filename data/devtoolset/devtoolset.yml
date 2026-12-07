@@ -1,0 +1,20 @@
+name: DevToolset
+description: Open source, database-free navigator of developer tools, with
+  categories, articles and a changelog.
+source_url: https://devtoolset.net/
+category: Development Tools
+tags:
+  - developer-tools
+  - open-source
+featured: false
+markdown: |-
+  ## Overview
+
+  DevToolset lists essential developer tools and publishes its own source code.
+
+  ## Features
+
+  - Categories from AI to analytics
+  - Articles
+  - Open source
+updated_at: 2026-12-07 17:17

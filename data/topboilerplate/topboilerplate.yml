@@ -1,0 +1,19 @@
+name: TopBoilerplate
+description: Directory of SaaS and directory boilerplates for starting a project faster.
+source_url: https://topboilerplate.com/
+category: Development Tools
+tags:
+  - boilerplate
+  - saas
+featured: false
+markdown: |-
+  ## Overview
+
+  TopBoilerplate lists starter kits so builders skip the setup work.
+
+  ## Features
+
+  - SaaS boilerplates
+  - Directory boilerplates
+  - Update notifications
+updated_at: 2026-12-07 17:17

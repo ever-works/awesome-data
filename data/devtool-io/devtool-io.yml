@@ -1,0 +1,20 @@
+name: DevTool.io
+description: Curated directory of developer tools for frontend, backend, DevOps
+  and AI work, with alternatives pages.
+source_url: https://devtool.io/
+category: Development Tools
+tags:
+  - developer-tools
+  - alternatives
+featured: false
+markdown: |-
+  ## Overview
+
+  DevTool.io helps developers find tools for any part of their stack.
+
+  ## Features
+
+  - Categories from APIs to authentication
+  - Alternatives pages
+  - Tool submissions
+updated_at: 2026-12-07 17:17

@@ -1,0 +1,21 @@
+name: SaaSBoilerplate.fr
+description: French-language list of SaaS boilerplates by framework, with a
+  guide to what a boilerplate includes.
+source_url: https://saasboilerplate.fr/
+category: Development Tools
+tags:
+  - boilerplate
+  - saas
+  - french
+featured: false
+markdown: |-
+  ## Overview
+
+  SaaSBoilerplate.fr helps French-speaking founders pick a starter kit for their SaaS.
+
+  ## Features
+
+  - Boilerplates by framework
+  - Explainer on boilerplates
+  - Submission form
+updated_at: 2026-12-07 17:17

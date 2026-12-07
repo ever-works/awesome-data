@@ -1,0 +1,21 @@
+name: Refined Directories List
+description: Sortable list of directories to submit a new product to, with price
+  and domain rating for each.
+source_url: https://refined.so/tools/seo-directories
+category: Meta Awesome Directories
+tags:
+  - directory-of-directories
+  - seo
+  - directory-submission
+featured: false
+markdown: |-
+  ## Overview
+
+  Refined keeps a list of product directories that helps plan where to submit after a launch.
+
+  ## Features
+
+  - Sort by price or domain rating
+  - Free and paid directories
+  - Link to each directory
+updated_at: 2026-12-07 17:17

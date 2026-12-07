@@ -2972,3 +2972,7 @@
   name: Lsp
 - id: europe
   name: Europe
+- id: deals
+  name: Deals
+- id: french
+  name: French

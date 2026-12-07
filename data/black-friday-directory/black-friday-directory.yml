@@ -1,0 +1,21 @@
+name: Black Friday Directory
+description: List of 80 places where software makers can submit a Black Friday
+  deal, with the price, process and submit link for each.
+source_url: https://www.blackfridaydirectory.com/
+category: Meta Awesome Directories
+tags:
+  - deals
+  - directory-of-directories
+  - saas
+featured: false
+markdown: |-
+  ## Overview
+
+  Black Friday Directory gathers the directories, roundup pages, GitHub lists and marketplaces that accept software deals, and rechecks them every season.
+
+  ## Features
+
+  - 80 places to submit a deal
+  - Price and submission steps for each
+  - Date of the last check
+updated_at: 2026-12-07 17:17
