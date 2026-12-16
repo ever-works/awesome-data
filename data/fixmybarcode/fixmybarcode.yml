@@ -1,0 +1,16 @@
+name: FixMyBarcode
+description: Recover numbers & clean PNG/SVG labels from blurry damaged barcodes
+  (UPC, EAN, Code 128). Free scans & preview.
+source_url: https://fixmybarcode.com
+category:
+  - development-tools
+tags:
+  - web
+  - app
+  - software
+collections: []
+featured: false
+updated_at: 2026-12-16 09:56
+status: pending
+submitted_by: a4d0c559-79ae-48dd-a818-527764330d88
+submitted_at: 2026-12-16 09:56
