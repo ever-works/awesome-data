@@ -1,13 +1,12 @@
 ## Overview
 
-DleCentral is a free curated directory of 100+ daily "-dle" and browser puzzle games across word, math, geography, trivia, history, music, movies, sports, and logic categories.
+DleCentral is a directory of 100+ daily "-dle" and browser puzzle games. Each listing links to the game on its maker's own site; the directory does not host the games.
 
 ## Features
 
-- 100+ curated daily and unlimited browser puzzle games
-- Category filtering across Word, Geography, Trivia, Math, Music, History, Sports, and Logic
-- Instant browser play with no signup required
-- English and Chinese localization
+- 11 categories: Word, Number / Math, Geography, Trivia / Knowledge, History, Music, Movies & TV, Video Games, Sports, Logic and Visual / Image
+- Search, plus favorites and "done today" checkmarks saved in the browser
+- English and Chinese interface
 
 ## Pricing
 
