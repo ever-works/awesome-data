@@ -1,6 +1,6 @@
 ## Overview
 
-B2B Influencers helps marketing teams find creators, newsletters and podcasts that cover a particular topic.
+B2B Influencers helps marketing teams find creators, newsletters and podcasts that cover a particular topic. Profiles are AI-assisted summaries of public posts, edited by Tim Keen, and link to the posts they rely on; creators can claim their profile or ask for a correction or removal.
 
 ## Features
 
