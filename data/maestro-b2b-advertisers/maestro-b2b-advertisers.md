@@ -1,6 +1,6 @@
 ## Overview
 
-Maestro groups B2B advertisers by what they sell. A company appears in the directory when the library has at least ten of its ads. The counts cover ads the library observed. They don't measure spend or sales.
+Maestro, a B2B ads agency, runs this directory and groups B2B advertisers by what they sell. A company appears in the directory when the library has at least ten of its ads. The counts cover ads the library observed. They don't measure spend or sales.
 
 ## Features
 
