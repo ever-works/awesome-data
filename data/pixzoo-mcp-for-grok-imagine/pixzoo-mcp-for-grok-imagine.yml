@@ -1,0 +1,13 @@
+name: pixzoo MCP for Grok Imagine
+description: Use Grok Imagine over MCP, through the API or in the browser.
+  pixzoo keeps models, credits and history in one account.
+source_url: https://pixzoo.ai/en/mcp/
+category:
+  - mcp-servers
+tags: []
+collections: []
+featured: false
+updated_at: 2026-12-26 05:39
+status: pending
+submitted_by: a89f9d43-4518-4a3f-8bf9-467a7d2dc1ca
+submitted_at: 2026-12-26 05:39
