@@ -1,0 +1,26 @@
+name: RankInPublic
+description: Launch directory for SaaS and web products with free listings, weekly
+  tournaments decided by user votes and a submission API for AI agents.
+source_url: https://rankinpublic.xyz/
+category: Launch & Product Directories
+tags:
+  - product-launch
+  - startups
+  - launches
+featured: false
+markdown: |-
+  ## Overview
+
+  RankInPublic is a launch directory for SaaS and web products. Makers list a product for free and compete for votes in weekly tournaments.
+
+  ## Features
+
+  - Public page for every listed product
+  - Weekly tournaments with user votes
+  - Free listing with a nofollow link; a dofollow link needs a badge on the product's homepage, a social post or a payment
+  - Submission API for AI agents, without an account or API key
+
+  ## Official Submission Route
+
+  https://rankinpublic.xyz/llms.txt
+updated_at: 2026-12-28 12:05
