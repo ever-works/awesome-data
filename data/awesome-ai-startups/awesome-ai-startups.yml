@@ -3,7 +3,7 @@ description: >-
   A curated list of AI startups built by independent founders, covering
   bootstrapped, pre-seed, and angel-funded products across 18 categories.
 source_url: https://github.com/nowork-studio/awesome-ai-startups
-category: Business & Entrepreneurship
+category: Business Entrepreneurship
 tags:
   - ai
   - startups
@@ -17,7 +17,7 @@ markdown: |-
 
   ## Features
 
-  - About 2,170 indie-built AI startups grouped into 18 categories, from marketing and AI agents to coding tools, audio, video, and design
+  - More than 2,200 indie-built AI startups grouped into 18 categories, from marketing and AI agents to coding tools, audio, video, and design
   - Inclusion limited to bootstrapped, pre-seed, or angel-funded startups with a live product that uses AI in a meaningful way
   - Series A and later companies, big-tech subsidiaries, and big-tech product pages are excluded
   - New startups are added by pull request, and contributors star the repository before submitting
@@ -29,4 +29,4 @@ markdown: |-
   ## Official Submission Route
 
   https://github.com/nowork-studio/awesome-ai-startups/blob/main/contributing.md
-updated_at: 2026-12-27 10:00
+updated_at: 2026-12-28 12:05
