@@ -13,7 +13,7 @@ Alongside listings, it publishes the True Cost Index, which calculates all-in co
 
 ## Pricing
 
-Free to browse and query without an account. Some national brand outbound links use affiliate links (disclosed on site); True Cost pricing methodology treats all brands identically.
+Free to browse and query without an account. The site says it uses no affiliate links. The makers' own app, MealConductor, is listed and marked as theirs.
 
 ## Links
 
