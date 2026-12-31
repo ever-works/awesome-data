@@ -1,0 +1,24 @@
+name: "58q8"
+description: "Free website directory in Chinese that lists AI tools, developer, design and office resources, with 24 scene packs that group sites by task."
+source_url: "https://www.58q8.com/"
+category: "AI & ML Awesome Hubs"
+tags:
+  - "ai-tools"
+  - "ai-directory"
+  - "web-directory"
+featured: false
+markdown: |
+  ## Overview
+
+  58q8 is a free website directory in Chinese. It lists more than 6,000 sites, about 1,300 of them AI tools, along with developer, design, office and learning resources.
+
+  ## Features
+
+  - 24 scene packs that group sites by task, such as making a slide deck or a short video, in the order they are used
+  - A page of AI tools whose official pages say they work in mainland China, with the date each one was checked
+  - An English version of the home page
+
+  ## Pricing
+
+  Free to browse.
+updated_at: "2026-12-31 08:07"
