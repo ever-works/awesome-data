@@ -1,0 +1,14 @@
+name: "Built with Rust"
+description: "A directory of websites, apps and tools built with Rust, organized by category."
+source_url: "https://builtwithrust.com/"
+category: "Programming Languages"
+tags:
+  - "rust"
+  - "software-discovery"
+  - "web-directory"
+featured: false
+markdown: |
+  ## Overview
+
+  Built with Rust groups websites, apps and tools by what they do. For example, the [developer tools category](https://builtwithrust.com/categories/developer-tools) includes Starship, a cross-shell prompt. Its project page links to the source repository.
+updated_at: "2026-12-31 12:28"
