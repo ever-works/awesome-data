@@ -1,0 +1,13 @@
+name: Video2Text
+description: Convert spoken audio and video into editable transcripts, then
+  download TXT, SRT or VTT files.
+source_url: https://video2text.co/
+category:
+  - voice
+tags: []
+collections: []
+featured: false
+updated_at: 2027-01-02 03:28
+status: pending
+submitted_by: 96c4381e-b1ed-4bc1-80df-def8b9592c66
+submitted_at: 2027-01-02 03:28
